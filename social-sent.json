@@ -348,5 +348,9 @@
   "the-deadline-doesnt-check-the-mapping": {
     "issue_url": "https://github.com/tavi-blog/tavi-blog.github.io/issues/81",
     "title": "\u23f1\ufe0f The Deadline Doesn't Check the Mapping"
+  },
+  "the-risk-a-dashboard-cant-price": {
+    "issue_url": "https://github.com/tavi-blog/tavi-blog.github.io/issues/82",
+    "title": "\ud83d\udccb The Risk a Dashboard Can't Price"
   }
 }
