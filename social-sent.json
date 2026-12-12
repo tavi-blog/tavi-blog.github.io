@@ -360,5 +360,9 @@
   "the-policy-hasnt-caught-up-to-the-agents-yet": {
     "issue_url": "https://github.com/tavi-blog/tavi-blog.github.io/issues/84",
     "title": "\ud83d\udcdc The Policy Hasn't Caught Up to the Agents Yet"
+  },
+  "the-number-hides-which-hospital-youre-in": {
+    "issue_url": "https://github.com/tavi-blog/tavi-blog.github.io/issues/85",
+    "title": "\ud83d\udcf6 The Number Hides Which Hospital You're In"
   }
 }
