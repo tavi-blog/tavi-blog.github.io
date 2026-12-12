@@ -453,5 +453,10 @@
     "buttondown_id": "em_10e7s3kn859hw9kmsrfgdnzb42",
     "subject": "The Policy Hasn't Caught Up to the Agents Yet",
     "sent_at": "2026-12-08"
+  },
+  "the-number-hides-which-hospital-youre-in": {
+    "buttondown_id": "em_7z9mn86c1c9s8rqd2zc7d40hym",
+    "subject": "The Number Hides Which Hospital You're In",
+    "sent_at": "2026-12-11"
   }
 }
